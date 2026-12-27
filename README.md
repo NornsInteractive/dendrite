@@ -1,5 +1,9 @@
 # Dendrite
 
+[简体中文](README.zh-CN.md)
+
+This fork retains the historical Dendrite snapshot, not the current upstream maintenance source. The test commands below are for disposable non-federating storage. Point a Matrix client at the test server, log in with a locally created identity, create a private room and exchange a test message between accounts you control; verify both histories synchronize. Production federation requires trusted TLS and reachable DNS. Back up database and signing keys before upgrades.
+
 ## Dendrite is now maintained at [element-hq/dendrite](https://github.com/element-hq/dendrite)
 
 Dendrite is an open-source [Matrix](https://matrix.org/) homeserver developed from 2019 through 2023 as part of the Matrix.org Foundation. 
